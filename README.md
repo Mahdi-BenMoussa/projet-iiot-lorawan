@@ -1,4 +1,4 @@
-# Télématique industrielle I-IoT — LoRaWAN / ChirpStack / MQTT / Python
+﻿# Télématique industrielle I-IoT — LoRaWAN / ChirpStack / MQTT / Python
 
 **Projet tutoré GSI 3 — ENICarthage, année universitaire 2026/2027**
 Mahdi BEN MOUSSA · Chahd REGUEZ · Yesmine AOUNALLAH — Encadrant : Prof. Montassar NAJARI
@@ -6,7 +6,6 @@ Mahdi BEN MOUSSA · Chahd REGUEZ · Yesmine AOUNALLAH — Encadrant : Prof. Mont
 Surveillance vibratoire de roulements en mode **100 % simulé** : seule la radio LoRa est émulée.
 Le protocole LoRaWAN (OTAA, AES-128, MIC, FCnt), le serveur ChirpStack, MQTT et toute l'analyse sont réels.
 
-📄 Rapport complet : [`docs/Rapport_Projet_IIoT_GSI3.pdf`](docs/Rapport_Projet_IIoT_GSI3.pdf)
 
 ---
 
