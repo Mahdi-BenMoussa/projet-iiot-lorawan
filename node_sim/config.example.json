@@ -1,0 +1,13 @@
+﻿{
+  "server_host": "127.0.0.1",
+  "server_port": 1700,
+  "gateway_eui": "0102030405060708",
+  "dev_eui": "REMPLACER_PAR_DEVEUI_CHIRPSTACK",
+  "join_eui": "0000000000000000",
+  "app_key": "REMPLACER_PAR_APPKEY_CHIRPSTACK",
+  "freq_mhz": 868.1,
+  "datr": "SF7BW125",
+  "fport": 1,
+  "frame_interval_s": 0.10,
+  "window_interval_s": 0.5
+}

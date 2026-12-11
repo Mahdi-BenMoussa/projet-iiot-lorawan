@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.db
+*.db-wal
+*.db-shm
+node_sim/state_*.json
+data/*.mat
+node_sim/config.json
+chirpstack-docker/

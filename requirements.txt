@@ -1,0 +1,8 @@
+numpy
+scipy
+pandas
+matplotlib
+paho-mqtt
+pycryptodome
+streamlit
+plotly
